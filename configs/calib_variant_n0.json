@@ -1,0 +1,6 @@
+{
+  "env": {
+    "OPT_QWEN_SKIP_LM_HEAD": "1",
+    "OPT_QWEN_NO_CACHE": "1"
+  }
+}

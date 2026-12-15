@@ -1,0 +1,142 @@
+{
+  "task": "starvla_qwenpi",
+  "framework": "QwenPI_v3",
+  "entry": "starVLA/training/train_starvla.py",
+  "assets": {
+    "base_vlm": "/content/work/starvla_qwenpi/assets/models/Qwen3-VL-4B-Instruct",
+    "train_data": "/content/work/starvla_qwenpi/assets/data/train_fixture",
+    "probe_data": "/content/work/starvla_qwenpi/assets/data/probe_fixture"
+  },
+  "train_config": {
+    "run_id": "bench_qwenpi_v3",
+    "seed": 42,
+    "is_debug": false,
+    "framework": {
+      "name": "QwenPI_v3",
+      "qwenvl": {
+        "base_vlm": "{base_vlm}",
+        "attn_implementation": "flash_attention_2",
+        "vl_hidden_dim": 2560
+      },
+      "action_model": {
+        "action_model_type": "LayerwiseFM",
+        "action_dim": 7,
+        "state_dim": 7,
+        "action_horizon": 8,
+        "repeated_diffusion_steps": 8,
+        "diffusion_model_cfg": {
+          "action_dit_hidden_dim": 1024
+        }
+      }
+    },
+    "datasets": {
+      "vla_data": {
+        "dataset_py": "lerobot_datasets",
+        "data_root_dir": "{train_data}",
+        "data_mix": "libero_goal",
+        "action_type": "delta_qpos",
+        "per_device_batch_size": 8,
+        "load_all_data_for_training": true,
+        "video_backend": "torchvision_av",
+        "image_size": [
+          224,
+          224
+        ]
+      }
+    },
+    "trainer": {
+      "max_train_steps": 1000,
+      "num_warmup_steps": 10,
+      "save_interval": 1000000,
+      "eval_interval": 1000000,
+      "repeated_diffusion_steps": 8,
+      "learning_rate": {
+        "base": 2.5e-05,
+        "qwen_vl_interface": 1e-05,
+        "action_model": 0.0001
+      },
+      "lr_scheduler_type": "cosine_with_min_lr",
+      "scheduler_specific_kwargs": {
+        "min_lr": 1e-06
+      },
+      "freeze_modules": "",
+      "logging_frequency": 10,
+      "gradient_clipping": 1.0,
+      "gradient_accumulation_steps": 1,
+      "gradient_checkpointing": false,
+      "optimizer": {
+        "name": "AdamW",
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "eps": 1e-08,
+        "weight_decay": 1e-08
+      }
+    }
+  },
+  "timing": {
+    "warmup_steps": 6,
+    "timed_steps": 24,
+    "seed": 42,
+    "max_ref_drift_pct": 6.0,
+    "min_benefit_speedup": 1.03,
+    "min_final_speedup": 1.25
+  },
+  "numerics": {
+    "seed": 42,
+    "steps": 2,
+    "sketch_dim": 1024,
+    "max_rel_loss_n1": 0.05,
+    "max_rel_loss_n2": 0.15,
+    "batch_size": 2
+  },
+  "trajectory": {
+    "steps": 60,
+    "ref_seeds": [
+      101,
+      202,
+      303,
+      404,
+      505,
+      606
+    ],
+    "probe_indices": [
+      0,
+      140,
+      280,
+      420,
+      560,
+      700,
+      840,
+      980
+    ],
+    "probe_seed": 99999,
+    "probe_steps": [
+      57,
+      58,
+      59
+    ],
+    "sigma_k": 3.0,
+    "spec": {
+      "endpoints": [
+        {
+          "name": "train_loss_last20",
+          "loss": "train",
+          "steps": [
+            40,
+            60
+          ]
+        },
+        {
+          "name": "probe_loss_last3",
+          "loss": "probe",
+          "steps": [
+            57,
+            60
+          ]
+        }
+      ]
+    }
+  }
+}

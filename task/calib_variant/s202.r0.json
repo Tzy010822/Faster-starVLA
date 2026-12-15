@@ -1,0 +1,456 @@
+{
+ "schema": "numerics-trajectory@1",
+ "adapter": "starvla_qwenpi_v3",
+ "case": {
+  "name": "s202",
+  "seed": 202,
+  "steps": 60,
+  "tree": "/content/work/starvla_qwenpi/ws/starVLA",
+  "config": "configs/calib_variant_n0.json",
+  "lr_scale": 1.0,
+  "enable_probe": true,
+  "deterministic": false,
+  "record_view": false,
+  "batch_size": null
+ },
+ "rank": 0,
+ "world_size": 1,
+ "torch": "2.6.0+cu124",
+ "math_mode": {
+  "matmul.allow_tf32": false,
+  "cudnn.allow_tf32": true,
+  "float32_matmul_precision": "highest",
+  "matmul.fp16_reduced_precision_reduction": true,
+  "matmul.bf16_reduced_precision_reduction": true,
+  "sdp.flash": true,
+  "sdp.mem_efficient": true,
+  "sdp.math": true,
+  "cudnn.deterministic": false,
+  "deterministic_algorithms": false
+ },
+ "steps": [
+  {
+   "step": 0,
+   "phase": "default",
+   "losses": {
+    "train": 1.56973135471344
+   }
+  },
+  {
+   "step": 1,
+   "phase": "default",
+   "losses": {
+    "train": 1.701607346534729
+   }
+  },
+  {
+   "step": 2,
+   "phase": "default",
+   "losses": {
+    "train": 1.4052778482437134
+   }
+  },
+  {
+   "step": 3,
+   "phase": "default",
+   "losses": {
+    "train": 1.980608344078064
+   }
+  },
+  {
+   "step": 4,
+   "phase": "default",
+   "losses": {
+    "train": 1.3688561916351318
+   }
+  },
+  {
+   "step": 5,
+   "phase": "default",
+   "losses": {
+    "train": 1.7376325130462646
+   }
+  },
+  {
+   "step": 6,
+   "phase": "default",
+   "losses": {
+    "train": 1.5706218481063843
+   }
+  },
+  {
+   "step": 7,
+   "phase": "default",
+   "losses": {
+    "train": 1.1366560459136963
+   }
+  },
+  {
+   "step": 8,
+   "phase": "default",
+   "losses": {
+    "train": 2.105553150177002
+   }
+  },
+  {
+   "step": 9,
+   "phase": "default",
+   "losses": {
+    "train": 1.2242945432662964
+   }
+  },
+  {
+   "step": 10,
+   "phase": "default",
+   "losses": {
+    "train": 2.1458871364593506
+   }
+  },
+  {
+   "step": 11,
+   "phase": "default",
+   "losses": {
+    "train": 1.366968035697937
+   }
+  },
+  {
+   "step": 12,
+   "phase": "default",
+   "losses": {
+    "train": 1.2362966537475586
+   }
+  },
+  {
+   "step": 13,
+   "phase": "default",
+   "losses": {
+    "train": 1.7520473003387451
+   }
+  },
+  {
+   "step": 14,
+   "phase": "default",
+   "losses": {
+    "train": 1.3142894506454468
+   }
+  },
+  {
+   "step": 15,
+   "phase": "default",
+   "losses": {
+    "train": 1.3499693870544434
+   }
+  },
+  {
+   "step": 16,
+   "phase": "default",
+   "losses": {
+    "train": 1.2332603931427002
+   }
+  },
+  {
+   "step": 17,
+   "phase": "default",
+   "losses": {
+    "train": 0.9657103419303894
+   }
+  },
+  {
+   "step": 18,
+   "phase": "default",
+   "losses": {
+    "train": 1.3017812967300415
+   }
+  },
+  {
+   "step": 19,
+   "phase": "default",
+   "losses": {
+    "train": 0.8804421424865723
+   }
+  },
+  {
+   "step": 20,
+   "phase": "default",
+   "losses": {
+    "train": 1.2720282077789307
+   }
+  },
+  {
+   "step": 21,
+   "phase": "default",
+   "losses": {
+    "train": 1.103124976158142
+   }
+  },
+  {
+   "step": 22,
+   "phase": "default",
+   "losses": {
+    "train": 0.9487658143043518
+   }
+  },
+  {
+   "step": 23,
+   "phase": "default",
+   "losses": {
+    "train": 0.8872820138931274
+   }
+  },
+  {
+   "step": 24,
+   "phase": "default",
+   "losses": {
+    "train": 1.0442652702331543
+   }
+  },
+  {
+   "step": 25,
+   "phase": "default",
+   "losses": {
+    "train": 0.8862972855567932
+   }
+  },
+  {
+   "step": 26,
+   "phase": "default",
+   "losses": {
+    "train": 1.156807780265808
+   }
+  },
+  {
+   "step": 27,
+   "phase": "default",
+   "losses": {
+    "train": 0.6608434915542603
+   }
+  },
+  {
+   "step": 28,
+   "phase": "default",
+   "losses": {
+    "train": 1.0495030879974365
+   }
+  },
+  {
+   "step": 29,
+   "phase": "default",
+   "losses": {
+    "train": 0.8901174068450928
+   }
+  },
+  {
+   "step": 30,
+   "phase": "default",
+   "losses": {
+    "train": 0.7810803055763245
+   }
+  },
+  {
+   "step": 31,
+   "phase": "default",
+   "losses": {
+    "train": 0.7773548364639282
+   }
+  },
+  {
+   "step": 32,
+   "phase": "default",
+   "losses": {
+    "train": 0.8704654574394226
+   }
+  },
+  {
+   "step": 33,
+   "phase": "default",
+   "losses": {
+    "train": 0.8767974376678467
+   }
+  },
+  {
+   "step": 34,
+   "phase": "default",
+   "losses": {
+    "train": 0.8333642482757568
+   }
+  },
+  {
+   "step": 35,
+   "phase": "default",
+   "losses": {
+    "train": 0.791354775428772
+   }
+  },
+  {
+   "step": 36,
+   "phase": "default",
+   "losses": {
+    "train": 0.7217915654182434
+   }
+  },
+  {
+   "step": 37,
+   "phase": "default",
+   "losses": {
+    "train": 0.7599443793296814
+   }
+  },
+  {
+   "step": 38,
+   "phase": "default",
+   "losses": {
+    "train": 0.5801003575325012
+   }
+  },
+  {
+   "step": 39,
+   "phase": "default",
+   "losses": {
+    "train": 0.6006655097007751
+   }
+  },
+  {
+   "step": 40,
+   "phase": "default",
+   "losses": {
+    "train": 0.680916965007782
+   }
+  },
+  {
+   "step": 41,
+   "phase": "default",
+   "losses": {
+    "train": 0.582999587059021
+   }
+  },
+  {
+   "step": 42,
+   "phase": "default",
+   "losses": {
+    "train": 0.5275633335113525
+   }
+  },
+  {
+   "step": 43,
+   "phase": "default",
+   "losses": {
+    "train": 0.6670437455177307
+   }
+  },
+  {
+   "step": 44,
+   "phase": "default",
+   "losses": {
+    "train": 0.4207436144351959
+   }
+  },
+  {
+   "step": 45,
+   "phase": "default",
+   "losses": {
+    "train": 0.6055589914321899
+   }
+  },
+  {
+   "step": 46,
+   "phase": "default",
+   "losses": {
+    "train": 0.6059916615486145
+   }
+  },
+  {
+   "step": 47,
+   "phase": "default",
+   "losses": {
+    "train": 0.7781603336334229
+   }
+  },
+  {
+   "step": 48,
+   "phase": "default",
+   "losses": {
+    "train": 0.72856605052948
+   }
+  },
+  {
+   "step": 49,
+   "phase": "default",
+   "losses": {
+    "train": 0.6790022253990173
+   }
+  },
+  {
+   "step": 50,
+   "phase": "default",
+   "losses": {
+    "train": 0.5376766324043274
+   }
+  },
+  {
+   "step": 51,
+   "phase": "default",
+   "losses": {
+    "train": 0.6467043161392212
+   }
+  },
+  {
+   "step": 52,
+   "phase": "default",
+   "losses": {
+    "train": 0.68868488073349
+   }
+  },
+  {
+   "step": 53,
+   "phase": "default",
+   "losses": {
+    "train": 0.5247595310211182
+   }
+  },
+  {
+   "step": 54,
+   "phase": "default",
+   "losses": {
+    "train": 0.5896233916282654
+   }
+  },
+  {
+   "step": 55,
+   "phase": "default",
+   "losses": {
+    "train": 0.5833641290664673
+   }
+  },
+  {
+   "step": 56,
+   "phase": "default",
+   "losses": {
+    "train": 0.5926837921142578
+   }
+  },
+  {
+   "step": 57,
+   "phase": "default",
+   "losses": {
+    "train": 0.6660479307174683,
+    "probe": 0.7172888517379761
+   }
+  },
+  {
+   "step": 58,
+   "phase": "default",
+   "losses": {
+    "train": 0.5516040325164795,
+    "probe": 0.7226181626319885
+   }
+  },
+  {
+   "step": 59,
+   "phase": "default",
+   "losses": {
+    "train": 0.42173585295677185,
+    "probe": 0.7246351838111877
+   }
+  }
+ ]
+}

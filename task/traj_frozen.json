@@ -1,0 +1,70 @@
+{
+ "schema": "numerics-trajectory-frozen@2",
+ "spec": {
+  "endpoints": [
+   {
+    "name": "train_loss_last20",
+    "loss": "train",
+    "steps": [
+     40,
+     60
+    ]
+   },
+   {
+    "name": "probe_loss_last3",
+    "loss": "probe",
+    "steps": [
+     57,
+     60
+    ]
+   }
+  ]
+ },
+ "k": 3.0,
+ "reference_seeds": [
+  101,
+  202,
+  303,
+  404,
+  505,
+  606
+ ],
+ "reference_values": {
+  "101": {
+   "train_loss_last20": 0.5736173167824745,
+   "probe_loss_last3": 0.6315456628799438
+  },
+  "202": {
+   "train_loss_last20": 0.5954856261610985,
+   "probe_loss_last3": 0.6955899198849996
+  },
+  "303": {
+   "train_loss_last20": 0.5936185047030449,
+   "probe_loss_last3": 0.6562831401824951
+  },
+  "404": {
+   "train_loss_last20": 0.5849918678402901,
+   "probe_loss_last3": 0.7407587766647339
+  },
+  "505": {
+   "train_loss_last20": 0.5921096324920654,
+   "probe_loss_last3": 0.7325958013534546
+  },
+  "606": {
+   "train_loss_last20": 0.5543959900736809,
+   "probe_loss_last3": 0.700191597143809
+  }
+ },
+ "endpoints": {
+  "train_loss_last20": {
+   "reference_mean": 0.5823698230087757,
+   "sigma_seed": 0.015870966160765092,
+   "delta": 0.047612898482295274
+  },
+  "probe_loss_last3": {
+   "reference_mean": 0.6928274830182394,
+   "sigma_seed": 0.04250115236295027,
+   "delta": 0.1275034570888508
+  }
+ }
+}

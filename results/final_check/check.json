@@ -1,0 +1,122 @@
+{
+  "task": "starvla_qwenpi",
+  "tree": "starVLA",
+  "config": "configs/r23.json",
+  "final": true,
+  "quick": false,
+  "skip_timing": false,
+  "n1": false,
+  "policy": {
+    "stage": 2,
+    "allow_n2": true,
+    "description": "Stage-2: N2 localized mixed-precision in Action DiT compute (BF16 with FP32 loss/time-embedding) unlocked, strictly requiring Gate 2 exact invariants + Gate 3 3-sigma PASS."
+  },
+  "evaluator_sha256": "dc2231b1ec14274d26fa76d9a76b49b791c9071bf076f48191a301f94c30ec2f",
+  "source_digest": "7e054337126cc175f1f414553f90f8ffdba31109e97c7c8f06d0e23b8dac59dd",
+  "gates": {
+    "gate0": {
+      "pass": true,
+      "problems": []
+    },
+    "gate2": {
+      "pass": true,
+      "tier": "N1",
+      "verdict": "PASS",
+      "note": "Exact invariants & loss within N1 lossless rounding tolerance; Gate 3 3-sigma validates trajectory.",
+      "max_rel_loss": 0.000746,
+      "violations": 1427,
+      "numerics_rc": 2,
+      "report_path": "/content/work/starvla_qwenpi/ws/runs/final_check/gate2_compare.json"
+    },
+    "gate3": {
+      "pass": true,
+      "seeds": [
+        101
+      ],
+      "sigma_k": 3.0,
+      "endpoints": {
+        "train_loss_last20": {
+          "state": "within",
+          "mean": 0.018690834939479872,
+          "sigma_seed": 0.015870966160765092,
+          "bound": 0.047612898482295274,
+          "mean_in_sigma": 1.1776746765225818,
+          "diffs": [
+            0.018690834939479872
+          ]
+        },
+        "probe_loss_last3": {
+          "state": "within",
+          "mean": 0.007483879725138309,
+          "sigma_seed": 0.04250115236295027,
+          "bound": 0.1275034570888508,
+          "mean_in_sigma": 0.1760865131662234,
+          "diffs": [
+            0.007483879725138309
+          ]
+        }
+      },
+      "verdict": "equivalent"
+    },
+    "gate1": {
+      "pass": true,
+      "mode": "interleaved",
+      "ref_pre_ms": 1240.575,
+      "ref_post_ms": 1234.151,
+      "ref_ms": 1237.363,
+      "ref_drift_pct": 0.52,
+      "cand_ms": 269.448,
+      "speedup": 4.5922,
+      "cand_spread_pct": 0.33,
+      "cand_peak_vram_gb": 46.55,
+      "ref_peak_vram_gb": 60.19,
+      "samples_per_sec": 29.69
+    }
+  },
+  "correctness": {
+    "measured_tier": "N1",
+    "trajectory": {
+      "seeds": [
+        101
+      ],
+      "sigma_k": 3.0,
+      "endpoints": {
+        "train_loss_last20": {
+          "state": "within",
+          "mean": 0.018690834939479872,
+          "sigma_seed": 0.015870966160765092,
+          "bound": 0.047612898482295274,
+          "mean_in_sigma": 1.1776746765225818,
+          "diffs": [
+            0.018690834939479872
+          ]
+        },
+        "probe_loss_last3": {
+          "state": "within",
+          "mean": 0.007483879725138309,
+          "sigma_seed": 0.04250115236295027,
+          "bound": 0.1275034570888508,
+          "mean_in_sigma": 0.1760865131662234,
+          "diffs": [
+            0.007483879725138309
+          ]
+        }
+      },
+      "verdict": "equivalent"
+    }
+  },
+  "performance": {
+    "ref_pre_ms": 1240.575,
+    "ref_post_ms": 1234.151,
+    "ref_ms": 1237.363,
+    "ref_drift_pct": 0.52,
+    "cand_ms": 269.448,
+    "speedup": 4.5922,
+    "cand_spread_pct": 0.33,
+    "cand_peak_vram_gb": 46.55,
+    "ref_peak_vram_gb": 60.19,
+    "samples_per_sec": 29.69
+  },
+  "status": "PASS",
+  "tier": "N1"
+}

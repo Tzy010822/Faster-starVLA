@@ -261,3 +261,7 @@ examples/realRobots/UnitreeG1_WholeBody/sdk_tools/SonicStar
 examples/realRobots/UnitreeG1_WholeBody/sdk_tools/sonicstar_wbc_deployment_reference
 
 !presets/README.md
+!docs/measurement.md
+!docs/validation.md
+!results/
+!results/**

@@ -1,0 +1,89 @@
+{
+ "status": "PASS",
+ "thresholds_sha256": "9cbb31464fd216848b43454bfce8d47d209dff35677cc49e3a10820e66a13161",
+ "errors": [],
+ "exact_failures": [],
+ "violations": [],
+ "arbitration": [],
+ "unresolved": [],
+ "excluded": {},
+ "dtype_changes": [],
+ "precision_mode_changes": [],
+ "checked": 2100,
+ "bitwise_identical": 700,
+ "closest": [
+  {
+   "ratio": 0.33333333333333337,
+   "where": "step2 r0 s1",
+   "tensor": "optim/adam/vla.qwen_vl_interface.model.model.visual.pos_embed.weight/exp_avg",
+   "rel_err": 0.011590558880252257,
+   "gate": 0.03477167664075677
+  },
+  {
+   "ratio": 0.33333333333333337,
+   "where": "step2 r0 s1",
+   "tensor": "optim/adam/vla.qwen_vl_interface.model.model.visual.deepstack_merger_list.2.norm.weight/exp_avg_sq",
+   "rel_err": 0.011065756279171236,
+   "gate": 0.033197268837513706
+  },
+  {
+   "ratio": 0.33333333333333337,
+   "where": "step2 r0 s1",
+   "tensor": "optim/adam/vla.qwen_vl_interface.model.model.visual.deepstack_merger_list.1.norm.weight/exp_avg",
+   "rel_err": 0.0175042268318514,
+   "gate": 0.0525126804955542
+  },
+  {
+   "ratio": 0.33333333333333337,
+   "where": "step2 r0 s1",
+   "tensor": "optim/adam/vla.qwen_vl_interface.model.model.language_model.layers.0.self_attn.k_norm.weight/exp_avg",
+   "rel_err": 0.01840205057568844,
+   "gate": 0.05520615172706532
+  },
+  {
+   "ratio": 0.33333333333333337,
+   "where": "step2 r0 s1",
+   "tensor": "optim/adam/vla.action_model.model.transformer_blocks.7.attn1.to_k.bias/exp_avg_sq",
+   "rel_err": 0.22162127207336366,
+   "gate": 0.6648638162200909
+  },
+  {
+   "ratio": 0.33333333333333337,
+   "where": "step2 r0 s1",
+   "tensor": "optim/adam/vla.action_model.model.transformer_blocks.14.attn1.to_k.bias/exp_avg",
+   "rel_err": 0.22948495998396673,
+   "gate": 0.6884548799519001
+  },
+  {
+   "ratio": 0.33333333333333337,
+   "where": "step2 r0 s1",
+   "tensor": "grad/adam#1/vla.qwen_vl_interface.model.model.visual.pos_embed.weight",
+   "rel_err": 0.015434619935532216,
+   "gate": 0.046303859806596646
+  },
+  {
+   "ratio": 0.33333333333333337,
+   "where": "step2 r0 s1",
+   "tensor": "grad/adam#1/vla.qwen_vl_interface.model.model.visual.blocks.0.norm2.weight",
+   "rel_err": 0.020086201174477066,
+   "gate": 0.060258603523431195
+  },
+  {
+   "ratio": 0.33333333333333337,
+   "where": "step2 r0 s1",
+   "tensor": "grad/adam#1/vla.qwen_vl_interface.model.model.language_model.layers.0.self_attn.q_norm.weight",
+   "rel_err": 0.013186375007827,
+   "gate": 0.039559125023480995
+  },
+  {
+   "ratio": 0.33333333333333337,
+   "where": "step2 r0 s1",
+   "tensor": "grad/adam#1/vla.action_model.model.transformer_blocks.21.attn1.to_k.bias",
+   "rel_err": 0.16828241862992263,
+   "gate": 0.5048472558897679
+  }
+ ],
+ "traced_only_cases": [],
+ "bitwise_trusted": true,
+ "measured_tier": "N1"
+}

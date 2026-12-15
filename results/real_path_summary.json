@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "tree": "/content/work/starvla_qwenpi/ws/starVLA",
+  "config": "configs/r23.json",
+  "phase1_train_save_s": 118.69,
+  "phase2_resume_s": 96.24,
+  "ckpt": "steps_10_pytorch_model.pt",
+  "predict_action_shape": [
+    1,
+    8,
+    7
+  ]
+}

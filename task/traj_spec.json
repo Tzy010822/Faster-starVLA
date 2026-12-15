@@ -1,0 +1,20 @@
+{
+  "endpoints": [
+    {
+      "name": "train_loss_last20",
+      "loss": "train",
+      "steps": [
+        40,
+        60
+      ]
+    },
+    {
+      "name": "probe_loss_last3",
+      "loss": "probe",
+      "steps": [
+        57,
+        60
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "seeds": [
+  101
+ ],
+ "sigma_k": 3.0,
+ "endpoints": {
+  "train_loss_last20": {
+   "state": "within",
+   "mean": 0.018690834939479872,
+   "sigma_seed": 0.015870966160765092,
+   "bound": 0.047612898482295274,
+   "mean_in_sigma": 1.1776746765225818,
+   "diffs": [
+    0.018690834939479872
+   ]
+  },
+  "probe_loss_last3": {
+   "state": "within",
+   "mean": 0.007483879725138309,
+   "sigma_seed": 0.04250115236295027,
+   "bound": 0.1275034570888508,
+   "mean_in_sigma": 0.1760865131662234,
+   "diffs": [
+    0.007483879725138309
+   ]
+  }
+ },
+ "verdict": "equivalent"
+}
